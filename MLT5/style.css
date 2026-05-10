@@ -1,0 +1,45 @@
+ body
+       {
+          margin: 100px;
+          padding:0%
+          background-color:rgba(148, 12, 12, 0.575)
+       }
+       #info
+      {
+          text-align: center;
+          font-size: 12px;
+           padding-bottom: 5px;
+      }
+       h3
+       {
+        font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        color: rgba(56, 33, 126, 0.954);
+        background-color: rgb(169, 146, 230);
+       }
+
+        p
+       {
+        font-family:Georgia, 'Times New Roman', Times, serif;
+        font-style: italic;
+        font-size: 16px;
+       }
+
+      #main-container
+       {
+        border: 1px solid rgb(168, 15, 15);
+        background-color: rgb(126, 98, 204);
+        border-radius: 20px;
+        padding: 10px;
+
+       }
+
+       .c1
+       {
+        font-weight: 500;
+        color:rgb(16, 5, 11);
+
+       }
+       #nav{
+        text-align: center;
+        font-size: 18px;
+       }
