@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+
+body {
+    margin: 0;
+    padding: 20px;
+    color: white;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(-45deg, #080f4b, #161c74, #000428, #2c5364);
+    background-size: 400% 400%;
+    animation: galaxyMove 12s ease infinite;
+}
+
+
+@keyframes galaxyMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+h2, h3, h4 {
+    transition: 0.3s;
+}
+
+h2:hover, h3:hover, h4:hover {
+    text-shadow: 0 0 10px #fff, 0 0 20px #00c3ff;
+    transform: scale(1.05);
+}
+
+/
+img {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #00c3ff;
+}
+
+
+a {
+    color: #9adfff;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 10px #00c3ff;
+}
+
+
+p, ul, hr {
+    animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: transparent url('https://www.transparenttextures.com/patterns/stardust.png');
+    opacity: 0.3;
+    animation: starsMove 60s linear infinite;
+    z-index: -1;
+}
+
+@keyframes starsMove {
+    from { transform: translateY(0); }
+    to { transform: translateY(-1000px); }
+}
+
+s
+
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+p, ul {
+    line-height: 1.6;
+
+}
+
+
+body {
+    padding: 15px;
+}
+
+
+h2 {
+    font-size: 1.5rem;
+}
+
+h3 {
+    font-size: 1.3rem;
+}
+
+h4 {
+    font-size: 1.1rem;
+}
+
+p, li, a {
+    font-size: 0.95rem;
+}
+
+
+.header {
+    text-align: center;
+}
+
+
+body > img:first-of-type {
+    display: block;
+    margin: 10px auto;
+}
+
+
+a img {
+    margin: 5px;
+}
+
+
+
+
+@media (min-width: 600px) {
+    body {
+        padding: 30px;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    p, li, a {
+        font-size: 1rem;
+    }
+}
+
+
+@media (min-width: 992px) {
+    body {
+        max-width: 900px;
+        margin: auto;
+    }
+
+    h2 {
+        font-size: 2.2rem;
+    }
+
+    h3 {
+        font-size: 1.5rem;
+    }
+
+    h4 {
+        font-size: 1.2rem;
+    }
+}
+
+
+a {
+    word-wrap: break-word;
+}
+
+
+hr {
+    margin: 20px 0;
+}
+
+
+ul {
+    padding-left: 20px;
+}
+
+
+a {
+    display: inline-block;
+    padding: 3px;
+}
+
+
+img[style*="5pc"], 
+img[style*="2in"] {
+    width: 100% !important;
+    max-width: 120px;
+}
+
+
+</style>
+
+
+<body class="body">
+
+    <h2 class="header">PORTFOLIO</h2>
+
+    <img src="images/image.jpg" style="width: 2in; height: 2in; border: 3px solid rgb(5,7,114); border-radius: 19pc;">
+
+    <p>
+        <b>Nucum, Arjay Carlo M.</b><br>
+        Concepcion, Tarlac, Philippines<br>
+        stargazerrjay10@gmail.com<br>
+        +63 994 042 1187 
+    </p>
+
+    <p>
+    Welcome to my <b>BS Information Technology Portfolio</b>! This portfolio
+        contains my coding lab exercises, showcasing my skills in organizing, managing, and handling
+        this course based on what I learned in class. It reflects my progress and understanding of the
+        subject.
+</p>
+
+    <hr>
+
+    <h2>&#127775; About Me</h2>
+
+    <p>
+    I am <b>Ajay Carlo</b>, an Information Technology student who continously learning some coding skills. I like mints, plain shirts, earning money, and of course, being successful. I perceive myself as an introvert but at the same time an extrovert—it depends on my environment. I’m someone who is soft-hearted but capable of ignoring people if they treat me badly
+    <hr>
+
+    <h3>&#128483; What I Believe In:</h3>
+    <ul>
+    <li>If it's for you it will find you</li>
+    <li>You can't control the storm, but you can learn to surf the waves</li>
+    <li>In the end they'll judge you anyway; so do whatever you want</li>
+</ul>
+
+<hr>
+
+<h2>🎓 Education</h2>
+
+<p>
+    <b>Benigno S. Aquino National High School (STEM)</b><br>
+    Senior High School
+</p>
+
+<p>
+    <b> Benigno S. Aquino National High School (Food Trades)</b><br>
+    Junior High School
+</p>
+
+<p>
+    <b>Talimundoc San Miguel Elementary School</b><br>
+    Elementary School
+</p>
+
+<hr>
+
+<h2>&#128187; Languages I Used Before:</h2>
+    <img src="images/java.jpg" style="width: 5pc; height: 5pc; border: 2px solid black; border-radius: 10pc;">
+    <img src="images/python.jpg" style="width: 5pc; height: 5pc; border: 2px solid black; border-radius: 10pc;">
+    <img src="images/html.jpg" style="width: 5pc; height: 5pc; border: 2px solid black; border-radius: 10pc;">
+
+<hr>
+
+    <h2>&#127986; My Projects</h2>
+
+    <h4>&#128392; MIDTERMS</h4>
+    <p>
+        <b>&#128193; MIDTERM LAB TASK 1:</b>
+<a href="MIDTERMS/MLT1/resume.html" target="_blank">
+    Resume
+</a><br>
+        <b>&#128193; MIDTERM LAB TASK 2:</b>
+<a href="MIDTERMS/MLT2/list.html" target="_blank">
+    List and Table
+</a><br>
+
+<b>&#128193; MIDTERM LAB TASK 3:</b>
+<a href="MIDTERMS/MLT3/forms.html" target="_blank">
+    Image Map
+</a><br>
+<b>&#128193; MIDTERM LAB TASK 4:</b>
+<a href="MIDTERMS/MLT4/map.html" target="_blank">
+    Css Resume
+</a><br>
+<b>&#128193; MIDTERM LAB TASK 5:</b>
+<a href="MIDTERMS/MLT5/cssresume.html" target="_blank">
+    Display Property
+</a><br>
+<b>&#128193; MIDTERM LAB TASK 6:</b>
+<a href="MIDTERMS/MLT6/display.html" target="_blank">
+    Display Property
+</a><br>
+<b>&#128193; MIDTERM LAB TASK 7:</b>
+<a href="MIDTERMS/MLT7/layout.html" target="_blank">
+    Semantic Layout
+</a><br>
+<b>&#128193; MIDTERM LAB TASK 2:</b>
+<a href="MIDTERMS/MLT8/stylesht.html" target="_blank">
+   Stylesheet
+</a><br>
+        Additional projects to be added...
+    </p>
+
+    <hr>
+
+    <h4>&#128392; FINALS</h4>
+<p>
+    <b>&#128193; FINAL LAB TASK 1:</b>
+        <a href="FINALS/FLT1/index.html" target="_blank">Ongoing...</a><br>
+
+    <b>&#128193; FINAL LAB TASK 2:</b>
+        <a href="FINALS/FLT2/index.html" target="_blank">Ongoing...</a><br>
+
+    <b>&#128193; FINAL LAB TASK 3:</b>
+        <a href="FINALS/FLT3/index.html" target="_blank">Ongoing...</a><br>
+
+    <b>&#128193; FINAL LAB TASK 4:</b>
+        <a href="FINALS/FLT4/index.html" target="_blank">Ongoing...</a>
+    </p>
+
+<hr>
+
+     <h2>&#128158; Hobbies:</h2>
+<ul>
+    <li>Making people laugh, it's my favorite hobby</li>
+    <li>Listening old love songs</li>
+    <li>Exploring some things that makes me the happiest</li>
+    <li>Eating icecream</li>
+</ul>
+
+<hr>
+
+    <h2>&#129504; Fun Fact About Me:</h2>
+<ul>
+    <li>I eat ice cream almost everyday</li>
+    <li>I want to be good at everything </li>
+    <li>I like going to the places where I can find peace and quiet</li>
+    <li>I like listening to the songs that make my heart melt</li>
+    <li>I'm very tall (fr fr)</li>
+</ul>
+
+    <hr>
+
+    <h2>&#128498; Skills:</h2>
+<ul>
+    <li>IT Professional (Soon)</li>
+    <li>Flexible</li>
+    <li>Positive Mindset</li>
+    <li>Active Listening</li>
+    <li>Coding Languages</li>
+</ul>
+
+    <hr>
+
+    <h2>📬 Contact Me</h2>
+
+<p>Click below to visit my accounts:</p>
+
+     <a href="https://www.tiktok.com/@jaeiiun?_r=1&_t=ZS-93aIyGrCzTd" target="_blank" style="text-decoration: none;">
+            <img src="images/tiktok.jpg" style="width: 5pc; height: 5pc:">
+  </a>
+\
+    <a href="https://www.instagram.com/stargazerrjay?igsh=MTd2eWJyZzdhazE0OQ=="_blank" style="text-decoration: none;">
+            <img src="images/instagram.jpg" style="width: 5pc; height: 5pc:">
+  </a>
+
+    <a href="https://www.facebook.com/share/1JQAp2NytU/" target="_blank" style="text-decoration: none;">
+                <img src="images/facebook.jpg" style="width: 5pc; height: 5pc:">
+  </a>
+
+</body>
+</html>

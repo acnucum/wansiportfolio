@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="styles/style.css">
+  <title>Request for Proposal</title>
+</head>
+
+<body>
+
+<form method="post">
+  <fieldset>
+    <legend style="color:rgb(0, 0, 225);">Request For Proposal</legend>
+
+    <table border="0">
+      
+      <tr>
+        <td>Your company:</td>
+        <td><input type="text" name="company"></td>
+      </tr>
+
+      <tr>
+        <td>Email:</td>
+        <td><input type="email" name="email"></td>
+      </tr>
+
+      <tr>
+        <td>Username:</td>
+        <td><input type="text" name="username"></td>
+      </tr>
+
+      <tr>
+        <td>Password:</td>
+        <td><input type="password" name="password"></td>
+      </tr>
+
+      <tr>
+        <td>Your business:</td>
+        <td>
+          <textarea name="business" placeholder="Briefly describe your business here."></textarea>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Company size:</td>
+        <td>
+          <input type="radio" name="company_size" value="less than 10"> Less than 10 <br>
+          <input type="radio" name="company_size" value="11 to 50"> 11 to 50 <br>
+          <input type="radio" name="company_size" value="50 to 200"> 50 to 200 <br>
+          <input type="radio" name="company_size" value="over 200"> Over 200
+        </td>
+      </tr>
+
+      <tr>
+        <td>Services:</td>
+        <td>
+          <input type="checkbox" name="services" value="Brand Identity"> Brand Identity
+          <input type="checkbox" name="services" value="New Website"> New Website
+          <input type="checkbox" name="services" value="Web Redesign"> Web Redesign
+        </td>
+      </tr>
+
+      <tr>
+        <td>Timeline:</td>
+        <td>
+          <select name="timeline">
+            <option value=""></option>
+            <option value="Immediately">Immediately</option>
+            <option value="1-2 weeks">1-2 weeks</option>
+            <option value="3-6 weeks">3-6 weeks</option>
+            <option value="2 months">2 months</option>
+          </select>
+          <br><br>
+          <input type="submit" value="Send to dev. design">
+        </td>
+      </tr>
+
+    </table>
+
+  </fieldset>
+</form>
+
+</body>
+</html>
